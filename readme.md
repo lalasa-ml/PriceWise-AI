@@ -18,6 +18,7 @@ PriceWise AI aims to simplify this process by providing a data-driven pricing re
 
 Instead of relying only on manual research, the system follows an automated pipeline:
 
+```text
 Product Image
      ↓
 Product Identification
